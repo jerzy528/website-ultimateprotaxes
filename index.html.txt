@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ultimate Pro Taxes</title>
+  <meta
+    name="description"
+    content="Ultimate Pro Taxes offers bookkeeping, payroll, and tax services for individuals and businesses."
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="brand">
+        <h1>Ultimate Pro Taxes</h1>
+        <p>Bookkeeping • Payroll • Tax Services</p>
+      </div>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="tag">Trusted support for individuals and businesses</span>
+        <h2>Professional Bookkeeping, Payroll, and Tax Services You Can Trust</h2>
+        <p>
+          Ultimate Pro Taxes helps individuals, self-employed professionals,
+          and businesses stay organized, compliant, and financially confident.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn">Book a Consultation</a>
+          <a href="#services" class="btn btn-secondary">View Services</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container trust-grid">
+        <div class="trust-box">Accurate and reliable financial support</div>
+        <div class="trust-box">Timely service and clear communication</div>
+        <div class="trust-box">Support for individuals and businesses</div>
+        <div class="trust-box">Professional and organized process</div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Services</h2>
+          <p>
+            We provide practical accounting support with a focus on accuracy,
+            compliance, and dependable service.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <div class="card">
+            <h3>Bookkeeping</h3>
+            <p>
+              Keep your financial records organized, accurate, and ready for
+              tax season and decision-making.
+            </p>
+            <ul>
+              <li>Monthly reconciliations</li>
+              <li>Financial reporting</li>
+              <li>Cleanup bookkeeping</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Payroll</h3>
+            <p>
+              Reliable payroll support designed to help businesses stay
+              accurate and compliant.
+            </p>
+            <ul>
+              <li>Payroll processing</li>
+              <li>Payroll tax support</li>
+              <li>Employee setup</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Individual Tax Returns</h3>
+            <p>
+              Professional tax preparation for employees, families, and
+              self-employed taxpayers.
+            </p>
+            <ul>
+              <li>W-2 and 1099 filing</li>
+              <li>Self-employed returns</li>
+              <li>Tax planning support</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Business Tax Returns</h3>
+            <p>
+              Tax preparation and filing support for LLCs, S Corps,
+              C Corps, and growing businesses.
+            </p>
+            <ul>
+              <li>Entity tax returns</li>
+              <li>Year-end filings</li>
+              <li>Compliance support</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-light">
+      <div class="container two-column">
+        <div>
+          <div class="section-title left">
+            <h2>About Ultimate Pro Taxes</h2>
+            <p>
+              We provide professional bookkeeping, payroll, and tax services
+              focused on accuracy, compliance, and personalized support.
+            </p>
+          </div>
+
+          <p>
+            Our goal is to help clients simplify financial processes,
+            stay compliant with filing requirements, and feel more confident
+            about their books, taxes, and reporting.
+          </p>
+
+          <div class="highlight">
+            <strong>Why clients choose us:</strong>
+            <p>
+              Personalized attention, organized processes, clear communication,
+              and dependable service.
+            </p>
+          </div>
+        </div>
+
+        <div class="card side-card">
+          <h3>Who We Help</h3>
+          <ul>
+            <li>Individuals and families</li>
+            <li>Self-employed professionals</li>
+            <li>Small business owners</li>
+            <li>LLCs and corporations</li>
+            <li>Growing businesses</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Simple Starting Prices</h2>
+          <p>
+            Final pricing may vary based on complexity, transaction volume,
+            payroll frequency, and service needs.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card">
+            <h3>Individual Tax Returns</h3>
+            <div class="price">Starting at $150</div>
+            <p>Ideal for W-2, 1099, and standard personal tax filings.</p>
+          </div>
+
+          <div class="price-card">
+            <h3>Bookkeeping</h3>
+            <div class="price">Starting at $300/mo</div>
+            <p>Monthly support for organized books and financial reporting.</p>
+          </div>
+
+          <div class="price-card">
+            <h3>Payroll</h3>
+            <div class="price">Starting at $100/mo</div>
+            <p>Payroll support to help employers stay accurate and compliant.</p>
+          </div>
+
+          <div class="price-card">
+            <h3>Business Tax Returns</h3>
+            <div class="price">Starting at $500</div>
+            <p>Entity return preparation for small businesses and corporations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-title">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <h4>Do you work with both individuals and businesses?</h4>
+            <p>Yes. We serve individuals, self-employed professionals, and businesses.</p>
+          </div>
+
+          <div class="faq-item">
+            <h4>Do you offer bookkeeping cleanup?</h4>
+            <p>Yes. We can help organize prior records and bring the books up to date.</p>
+          </div>
+
+          <div class="faq-item">
+            <h4>Do you offer remote services?</h4>
+            <p>Yes. Services can be provided remotely for convenience and flexibility.</p>
+          </div>
+
+          <div class="faq-item">
+            <h4>Can you help with prior-year tax returns?</h4>
+            <p>Yes. Prior-year returns can be prepared depending on the records available.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container two-column">
+        <div>
+          <div class="section-title left">
+            <h2>Contact Ultimate Pro Taxes</h2>
+            <p>
+              Reach out for bookkeeping, payroll, individual tax returns,
+              or business tax services.
+            </p>
+          </div>
+
+          <div class="info-box">
+            <strong>Phone</strong>
+            <p>(555) 123-4567</p>
+          </div>
+
+          <div class="info-box">
+            <strong>Email</strong>
+            <p>info@ultimateprotaxes.com</p>
+          </div>
+
+          <div class="info-box">
+            <strong>Business Hours</strong>
+            <p>Monday - Friday | 9:00 AM - 6:00 PM</p>
+          </div>
+        </div>
+
+        <form class="contact-form" onsubmit="showMessage(event)">
+          <label for="name">Name</label>
+          <input id="name" type="text" placeholder="Your full name" required />
+
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="you@example.com" required />
+
+          <label for="phone">Phone</label>
+          <input id="phone" type="text" placeholder="(555) 123-4567" />
+
+          <label for="service">Service Needed</label>
+          <select id="service" required>
+            <option value="">Select a service</option>
+            <option>Bookkeeping</option>
+            <option>Payroll</option>
+            <option>Individual Tax Return</option>
+            <option>Business Tax Return</option>
+            <option>Consultation</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Tell us how we can help"></textarea>
+
+          <button class="btn" type="submit">Send Request</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Ultimate Pro Taxes. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    function showMessage(event) {
+      event.preventDefault();
+      alert("Thank you! Your request has been received. Connect this form to email or a form service before publishing.");
+    }
+  </script>
+</body>
+</html>
